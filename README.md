@@ -7,7 +7,7 @@
 
 下载https://github.com/nyfair/zigrika-buildbot/releases ，将所有文件解压到同一目录，运行3个exe文件  
 下载https://git.xeondev.com/WavyRooms/helios/releases ，将这些文件放入游戏安装目录\\Client\\Binaries\\Win64  
-下载https://git.xeondev.com/RabbyDevs/zigrika-pakfile/releases ，将这些文件放入游戏安装目录\\Client\\Content\\Paks  
+下载https://git.xeondev.com/WavyRooms/pakfile-cs/releases ，将这些文件放入游戏安装目录\\Client\\Content\\Paks  
 用管理员权限运行helios\_launcher.exe  
 启动游戏后，在左上角登录ip填http://127.0.0.1:10001
 
