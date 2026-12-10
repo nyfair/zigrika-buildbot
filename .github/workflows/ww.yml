@@ -10,12 +10,12 @@ jobs:
   build:
     runs-on: windows-latest
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     - uses: mlugg/setup-zig@v2
       with:
         version: 0.16.0
     - name: Cache
-      uses: actions/cache@v5
+      uses: actions/cache@v6
       with:
         path: zizzy
         key: zizzy
@@ -34,7 +34,7 @@ jobs:
         cd build
         zig build -Doptimize=ReleaseSmall
         mv zig-out/bin/*.exe ./
-        curl -OL https://git.xeondev.com/WavyRooms/bindata/releases/download/4.0.0.0B/BinData.zip
+        curl -OL https://git.xeondev.com/WavyRooms/bindata/releases/download/4.0.0.1B/BinData.zip
         7z x BinData.zip -oassets
         7z a ..\zigrika.7z assets\ state\ *.exe
     - name: Upload
